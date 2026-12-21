@@ -1,0 +1,21 @@
+[build-system]
+requires=["setuptools>=69"]
+build-backend="setuptools.build_meta"
+[project]
+name="aisx-codeiq"
+version="1.0.0"
+description="Repository intelligence, evidence-grounded review and human-approved code change workflow"
+requires-python=">=3.11"
+dependencies=["fastapi>=0.115,<1","uvicorn>=0.30,<1","pydantic>=2.9,<3","httpx>=0.27,<1"]
+[project.optional-dependencies]
+dev=["pytest>=8,<10"]
+treesitter=["tree-sitter>=0.25,<0.28","tree-sitter-python>=0.23,<0.26"]
+git=["GitPython>=3.1,<4"]
+graph=["langgraph>=1,<2"]
+mcp=["mcp>=1.12,<2"]
+[tool.setuptools.packages.find]
+include=["codeiq*"]
+[tool.setuptools.package-data]
+codeiq=["static/*"]
+[tool.pytest.ini_options]
+testpaths=["tests"]

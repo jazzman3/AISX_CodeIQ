@@ -1,0 +1,11 @@
+{
+  "scope": "trusted built-in synthetic fixture only; direct function assertions, not Docker or pytest",
+  "baseline": {
+    "test_fresh_default": "fail",
+    "test_preserves_explicit_list": "pass"
+  },
+  "candidate": {
+    "test_fresh_default": "pass",
+    "test_preserves_explicit_list": "pass"
+  }
+}
